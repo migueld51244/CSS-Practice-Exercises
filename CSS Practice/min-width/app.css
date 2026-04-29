@@ -1,0 +1,21 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.no-width {
+    display: inline-block;
+    background-color: burlywood;
+}
+
+.width {
+    display: inline-block;
+    background-color: lightgoldenrodyellow;
+    width: 100px;
+}
+
+.min-width {
+    display: inline-block;
+    background-color: lightseagreen;
+    min-width: 100px;
+}

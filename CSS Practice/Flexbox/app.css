@@ -1,0 +1,46 @@
+.flex-container {
+    background-color: saddlebrown;
+    height: 800px;
+    display: flex;
+    color: aliceblue;
+    font-size: 30px;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+    width: 600px;
+    align-content: center;
+}
+
+.flex-item-1 {
+    width: 200px;
+    height: 200px;
+    /* font-size: 90px; */
+    background-color: blue;
+    order: 4;
+    align-self: flex-end;
+}
+
+.flex-item-2 {
+    width: 200px;
+    height: 200px;
+    /* font-size: 200px; */
+    background-color: purple;
+    order: 2;
+}
+
+.flex-item-3 {
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    /* font-size: 150px; */
+    order: 1;
+}
+
+.flex-item-4 {
+    width: 200px;
+    height: 200px;
+    /* font-size: 120px; */
+    background-color: green;
+    order: 3;
+}

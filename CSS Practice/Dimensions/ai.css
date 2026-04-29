@@ -1,0 +1,16 @@
+a {
+    font-size: 16px;
+    width: 300px;
+    height: 500px;
+    background-color: yellow;
+}
+
+img {
+    width: 100px;
+}
+
+#clear-div {
+    width: 300px;
+    height: 200px;
+    background-color: brown;
+}

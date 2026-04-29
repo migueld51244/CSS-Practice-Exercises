@@ -1,0 +1,27 @@
+a:link {
+    color: blue;
+}
+
+a:visited {
+    color: magenta;
+}
+
+a:active {
+    color: red;
+}
+
+a:hover {
+    color: yellow;
+}
+
+li:first-child {
+    color: purple;
+}
+
+li:last-child {
+    color: red;
+}
+
+li:nth-child(2){
+    color: red;
+}

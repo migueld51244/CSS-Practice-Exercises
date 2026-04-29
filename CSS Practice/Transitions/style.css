@@ -1,0 +1,13 @@
+.card {
+    width: 500px;
+    height: 500px;
+    background-color: lightblue;
+    transition: background-color 2s, border-radius 3s;
+    border: 5px solid black;
+}
+
+.card:hover {
+    background-color: lightcoral;
+    border-radius: 50%;
+    border: 20px dashed green;
+}

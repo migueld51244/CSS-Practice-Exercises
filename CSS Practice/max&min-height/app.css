@@ -1,0 +1,10 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.box-2 {
+    width: 1000px;
+    background-color: red;
+    min-height: 400px;
+}

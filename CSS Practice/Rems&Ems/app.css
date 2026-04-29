@@ -1,0 +1,7 @@
+a {
+    font-size: 50px;
+    padding: 0.4em 0.8em;
+    border-radius: 0.4em;
+    background-color: blue;
+    display: inline-block;
+}
